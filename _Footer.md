@@ -1,1 +1,0 @@
-Check out my channel and I hope you enjoy!
